@@ -1,3 +1,3 @@
-Run: 
-terminal: python manage.py runserver 8000 || in folder: ../web/backend
+Run in terminal: 
+python manage.py runserver 8000 || in folder: ../web/backend
 npm start || in folder: ../web/frontend
